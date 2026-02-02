@@ -1,0 +1,169 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: black;
+}
+ header {
+     display: flex;
+     flex-wrap: wrap ;
+ }
+header {
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem, 2rem;
+    background-color: rgb(255, 0, 0);
+    color: white;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: yellow;
+}
+
+nav {
+    gap: 2rem;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+@media (max-width: 425px) {
+    nav a {
+        font-size: 9.5rem;
+    }
+}
+
+main {
+    padding: 2rem;
+    min-height: 100vh;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 1rem;
+    font-size: 2.5rem;
+    color: red;
+}
+
+main p {
+    margin-bottom: 2rem;
+    font-size: 1.2rem;
+}
+
+.hero {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero img{
+    width: 350px;
+    min-width: 275px;
+    border-radius: 12px;
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.hero-text h2 {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    color: red;;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    text-align: justify;
+    font-style: italic;
+}
+
+.hero-text ul {
+    text-align: left;
+    margin: 0 0 2rem 2rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+.obs{
+    color: grey;
+}
+
+.produtos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.card {
+    flex: 1;
+    min-width: 250px;
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: center;
+    background-color: red;
+    color: white;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 1rem;
+    border-radius: 50%;
+}
+
+.yellow {
+    color: black;
+    background-color: yellow;
+}
+
+.blue {
+    color:white;
+    background-color: blue;
+}
+
+.green {
+    color: white;
+    background-color: green;
+}
+
+.orange {
+    color: white;
+    background-color: orange;
+}
+
+.purple {
+    color: white;
+    background-color: blueviolet;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center ;
+    padding: 2rem;
+}
